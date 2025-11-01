@@ -1,0 +1,75 @@
+{"level":"warn","message":"⚠️  Advertencia: La extensión pgvector no está instalada. Instale la extensión pgvector para funcionalidad RAG con PostgreSQL.","timestamp":"2025-10-30 19:22:07"}
+{"level":"warn","message":"⚠️  Advertencia: La extensión pgvector no está instalada. Instale la extensión pgvector para funcionalidad RAG con PostgreSQL.","timestamp":"2025-10-30 19:22:07"}
+{"level":"info","message":"Conexión a PostgreSQL establecida exitosamente","timestamp":"2025-10-30 19:22:07"}
+{"level":"info","message":"Conectado a: localhost:5432/aulaia_db","timestamp":"2025-10-30 19:22:07"}
+{"level":"info","message":"Directorio de archivos temporales inicializado:","path":"uploads\\temp_chat_files","timestamp":"2025-10-30 19:22:07"}
+{"allowedPaths":["C:\\Users\\tonyl\\Desktop\\AulaIA\\backend\\uploads","C:\\Users\\tonyl\\Desktop\\AulaIA\\backend\\resources","C:\\Users\\tonyl\\Desktop\\AulaIA\\backend\\docs","C:\\Users\\tonyl\\Desktop\\AulaIA\\backend\\backend\\docs"],"level":"info","message":"Servidor MCP iniciado en el puerto 8080","timestamp":"2025-10-30 19:22:07"}
+{"level":"info","localFilesPort":8080,"message":"Todos los servidores MCP iniciados exitosamente","timestamp":"2025-10-30 19:22:07"}
+{"level":"info","message":"✅ Servidor MCP iniciado exitosamente","timestamp":"2025-10-30 19:22:07"}
+{"level":"info","message":"🚀 AulaIA Backend iniciado exitosamente","timestamp":"2025-10-30 19:22:07"}
+{"level":"info","message":"📍 Puerto: 3003","timestamp":"2025-10-30 19:22:07"}
+{"level":"info","message":"🌍 Entorno: development","timestamp":"2025-10-30 19:22:07"}
+{"level":"info","message":"🔗 Frontend URL: http://localhost:5174","timestamp":"2025-10-30 19:22:07"}
+{"level":"info","message":"📊 Base de datos: localhost:5432/aulaia_db","timestamp":"2025-10-30 19:22:07"}
+{"level":"info","message":"🤖 Qdrant: http://localhost:6333","timestamp":"2025-10-30 19:22:07"}
+{"level":"info","message":"Limpieza de archivos temporales completada","timestamp":"2025-10-30 19:22:13"}
+{"error":"Token expirado","level":"error","message":"Error obteniendo usuario desde token:","timestamp":"2025-10-30 19:22:33"}
+{"duration":"62ms","level":"warn","message":"HTTP Response","method":"GET","statusCode":401,"timestamp":"2025-10-30 19:22:33","url":"/api/auth/me"}
+{"contentLength":"52","contentType":"application/json","ip":"::1","level":"info","message":"HTTP Request","method":"POST","timestamp":"2025-10-30 19:22:59","url":"/api/auth/login","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0"}
+{"action":"USER_LOGIN","category":"USER_ACTIVITY","details":{"timestamp":"2025-10-31T01:23:00.910Z"},"level":"info","message":"User activity","timestamp":"2025-10-30 19:23:00","userId":2}
+{"action":"USER_LOGIN","category":"USER_ACTIVITY","details":{"email":"admin@uta.edu","ip":null,"userAgent":null},"level":"info","message":"User activity","timestamp":"2025-10-30 19:23:00","userId":2}
+{"email":"admin@uta.edu","ip":"::1","level":"info","message":"Usuario inició sesión:","timestamp":"2025-10-30 19:23:00","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0","userId":2}
+{"contentLength":"16","contentType":"application/json","ip":"::1","level":"info","message":"HTTP Request","method":"POST","timestamp":"2025-10-30 19:23:07","url":"/api/chat","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0"}
+{"documentId":null,"error":"Cannot destructure property 'shard_key' of 'undefined' as it is undefined.","level":"error","message":"Error buscando documentos relevantes en Qdrant:","queryLength":4,"timestamp":"2025-10-30 19:23:08","userId":2}
+{"level":"info","message":"Respuesta generada exitosamente por Gemini","queryLength":4,"responseLength":61,"timestamp":"2025-10-30 19:23:09"}
+{"documentsUsed":0,"fileAccessUsed":false,"level":"info","message":"Respuesta generada exitosamente por Gemini","queryLength":4,"responseLength":61,"timestamp":"2025-10-30 19:23:09"}
+{"category":"AI_QUERY","level":"info","message":"AI Query processed","metadata":{"sources":null,"success":true},"query":"Hola","responseTime":2327,"timestamp":"2025-10-30 19:23:09","userId":2}
+{"category":"AI_QUERY","level":"info","message":"AI Query processed","metadata":{"contextLength":0,"relevantDocs":0,"sources":null},"query":"Hola","responseTime":2327,"timestamp":"2025-10-30 19:23:09","userId":2}
+{"level":"info","message":"Consulta procesada exitosamente:","queryLength":4,"responseLength":61,"sourcesCount":0,"timestamp":"2025-10-30 19:23:09","userId":2}
+{"contentLength":"23","contentType":"application/json","ip":"::1","level":"info","message":"HTTP Request","method":"POST","timestamp":"2025-10-30 19:23:22","url":"/api/chat","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0"}
+{"documentId":null,"error":"Cannot destructure property 'shard_key' of 'undefined' as it is undefined.","level":"error","message":"Error buscando documentos relevantes en Qdrant:","queryLength":11,"timestamp":"2025-10-30 19:23:23","userId":2}
+{"level":"info","message":"Respuesta generada exitosamente por Gemini","queryLength":11,"responseLength":217,"timestamp":"2025-10-30 19:23:25"}
+{"documentsUsed":0,"fileAccessUsed":false,"level":"info","message":"Respuesta generada exitosamente por Gemini","queryLength":11,"responseLength":217,"timestamp":"2025-10-30 19:23:25"}
+{"category":"AI_QUERY","level":"info","message":"AI Query processed","metadata":{"sources":null,"success":true},"query":"Como estas?","responseTime":2861,"timestamp":"2025-10-30 19:23:25","userId":2}
+{"category":"AI_QUERY","level":"info","message":"AI Query processed","metadata":{"contextLength":0,"relevantDocs":0,"sources":null},"query":"Como estas?","responseTime":2861,"timestamp":"2025-10-30 19:23:25","userId":2}
+{"level":"info","message":"Consulta procesada exitosamente:","queryLength":11,"responseLength":217,"sourcesCount":0,"timestamp":"2025-10-30 19:23:25","userId":2}
+{"contentLength":"35","contentType":"application/json","ip":"::1","level":"info","message":"HTTP Request","method":"POST","timestamp":"2025-10-30 19:23:52","url":"/api/chat","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0"}
+{"documentId":null,"error":"Cannot destructure property 'shard_key' of 'undefined' as it is undefined.","level":"error","message":"Error buscando documentos relevantes en Qdrant:","queryLength":23,"timestamp":"2025-10-30 19:23:52","userId":2}
+{"level":"info","message":"Respuesta generada exitosamente por Gemini","queryLength":23,"responseLength":26,"timestamp":"2025-10-30 19:23:54"}
+{"documentsUsed":0,"fileAccessUsed":false,"level":"info","message":"Respuesta generada exitosamente por Gemini","queryLength":23,"responseLength":26,"timestamp":"2025-10-30 19:23:54"}
+{"category":"AI_QUERY","level":"info","message":"AI Query processed","metadata":{"sources":null,"success":true},"query":"Cual es la suma de 2+2?","responseTime":2458,"timestamp":"2025-10-30 19:23:54","userId":2}
+{"category":"AI_QUERY","level":"info","message":"AI Query processed","metadata":{"contextLength":0,"relevantDocs":0,"sources":null},"query":"Cual es la suma de 2+2?","responseTime":2458,"timestamp":"2025-10-30 19:23:54","userId":2}
+{"level":"info","message":"Consulta procesada exitosamente:","queryLength":23,"responseLength":26,"sourcesCount":0,"timestamp":"2025-10-30 19:23:54","userId":2}
+{"level":"info","message":"Recibida señal SIGINT, deteniendo servidores MCP...","timestamp":"2025-10-30 19:24:14"}
+{"level":"warn","message":"⚠️  Advertencia: La extensión pgvector no está instalada. Instale la extensión pgvector para funcionalidad RAG con PostgreSQL.","timestamp":"2025-10-31 18:36:13"}
+{"level":"warn","message":"⚠️  Advertencia: La extensión pgvector no está instalada. Instale la extensión pgvector para funcionalidad RAG con PostgreSQL.","timestamp":"2025-10-31 18:36:13"}
+{"level":"info","message":"Conexión a PostgreSQL establecida exitosamente","timestamp":"2025-10-31 18:36:13"}
+{"level":"info","message":"Conectado a: localhost:5432/aulaia_db","timestamp":"2025-10-31 18:36:13"}
+{"level":"info","message":"Directorio de archivos temporales inicializado:","path":"uploads\\temp_chat_files","timestamp":"2025-10-31 18:36:13"}
+{"allowedPaths":["C:\\Users\\tonyl\\Desktop\\AulaIA\\backend\\uploads","C:\\Users\\tonyl\\Desktop\\AulaIA\\backend\\resources","C:\\Users\\tonyl\\Desktop\\AulaIA\\backend\\docs","C:\\Users\\tonyl\\Desktop\\AulaIA\\backend\\backend\\docs"],"level":"info","message":"Servidor MCP iniciado en el puerto 8080","timestamp":"2025-10-31 18:36:13"}
+{"level":"info","localFilesPort":8080,"message":"Todos los servidores MCP iniciados exitosamente","timestamp":"2025-10-31 18:36:13"}
+{"level":"info","message":"✅ Servidor MCP iniciado exitosamente","timestamp":"2025-10-31 18:36:13"}
+{"level":"info","message":"🚀 AulaIA Backend iniciado exitosamente","timestamp":"2025-10-31 18:36:13"}
+{"level":"info","message":"📍 Puerto: 3003","timestamp":"2025-10-31 18:36:13"}
+{"level":"info","message":"🌍 Entorno: development","timestamp":"2025-10-31 18:36:13"}
+{"level":"info","message":"🔗 Frontend URL: http://localhost:5174","timestamp":"2025-10-31 18:36:13"}
+{"level":"info","message":"📊 Base de datos: localhost:5432/aulaia_db","timestamp":"2025-10-31 18:36:13"}
+{"level":"info","message":"🤖 Qdrant: http://localhost:6333","timestamp":"2025-10-31 18:36:13"}
+{"level":"info","message":"Limpieza de archivos temporales completada","timestamp":"2025-10-31 18:36:19"}
+{"level":"info","message":"Recibida señal SIGINT, deteniendo servidores MCP...","timestamp":"2025-10-31 18:37:01"}
+{"level":"warn","message":"⚠️  Advertencia: La extensión pgvector no está instalada. Instale la extensión pgvector para funcionalidad RAG con PostgreSQL.","timestamp":"2025-10-31 18:38:35"}
+{"level":"warn","message":"⚠️  Advertencia: La extensión pgvector no está instalada. Instale la extensión pgvector para funcionalidad RAG con PostgreSQL.","timestamp":"2025-10-31 18:38:35"}
+{"level":"info","message":"Conexión a PostgreSQL establecida exitosamente","timestamp":"2025-10-31 18:38:35"}
+{"level":"info","message":"Conectado a: localhost:5432/aulaia_db","timestamp":"2025-10-31 18:38:35"}
+{"level":"info","message":"Directorio de archivos temporales inicializado:","path":"uploads\\temp_chat_files","timestamp":"2025-10-31 18:38:35"}
+{"allowedPaths":["C:\\Users\\tonyl\\Desktop\\AulaIA\\backend\\uploads","C:\\Users\\tonyl\\Desktop\\AulaIA\\backend\\resources","C:\\Users\\tonyl\\Desktop\\AulaIA\\backend\\docs","C:\\Users\\tonyl\\Desktop\\AulaIA\\backend\\backend\\docs"],"level":"info","message":"Servidor MCP iniciado en el puerto 8080","timestamp":"2025-10-31 18:38:35"}
+{"level":"info","localFilesPort":8080,"message":"Todos los servidores MCP iniciados exitosamente","timestamp":"2025-10-31 18:38:35"}
+{"level":"info","message":"✅ Servidor MCP iniciado exitosamente","timestamp":"2025-10-31 18:38:35"}
+{"level":"info","message":"🚀 AulaIA Backend iniciado exitosamente","timestamp":"2025-10-31 18:38:35"}
+{"level":"info","message":"📍 Puerto: 3003","timestamp":"2025-10-31 18:38:35"}
+{"level":"info","message":"🌍 Entorno: development","timestamp":"2025-10-31 18:38:35"}
+{"level":"info","message":"🔗 Frontend URL: http://localhost:5174","timestamp":"2025-10-31 18:38:35"}
+{"level":"info","message":"📊 Base de datos: localhost:5432/aulaia_db","timestamp":"2025-10-31 18:38:35"}
+{"level":"info","message":"🤖 Qdrant: http://localhost:6333","timestamp":"2025-10-31 18:38:35"}
+{"level":"info","message":"Limpieza de archivos temporales completada","timestamp":"2025-10-31 18:38:41"}
+{"duration":"305ms","level":"info","message":"HTTP Response","method":"GET","statusCode":304,"timestamp":"2025-10-31 18:39:37","url":"/api/auth/me","userId":2}

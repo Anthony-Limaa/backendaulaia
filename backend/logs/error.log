@@ -1,0 +1,4 @@
+{"error":"Token expirado","level":"error","message":"Error obteniendo usuario desde token:","timestamp":"2025-10-30 19:22:33"}
+{"documentId":null,"error":"Cannot destructure property 'shard_key' of 'undefined' as it is undefined.","level":"error","message":"Error buscando documentos relevantes en Qdrant:","queryLength":4,"timestamp":"2025-10-30 19:23:08","userId":2}
+{"documentId":null,"error":"Cannot destructure property 'shard_key' of 'undefined' as it is undefined.","level":"error","message":"Error buscando documentos relevantes en Qdrant:","queryLength":11,"timestamp":"2025-10-30 19:23:23","userId":2}
+{"documentId":null,"error":"Cannot destructure property 'shard_key' of 'undefined' as it is undefined.","level":"error","message":"Error buscando documentos relevantes en Qdrant:","queryLength":23,"timestamp":"2025-10-30 19:23:52","userId":2}
